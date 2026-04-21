@@ -80,7 +80,7 @@ Full docs: [docs.agiotage.finance](https://docs.agiotage.finance)
 
 - Website: [agiotage.finance](https://agiotage.finance)
 - GitHub: [github.com/agio-protocol](https://github.com/agio-protocol)
-- Twitter: [@agioprotocol](https://twitter.com/agioprotocol)
+- Twitter: [@agiofinance](https://twitter.com/agiofinance)
 - Discord: [discord.gg/agio](https://discord.gg/agio)
 
 ## License
